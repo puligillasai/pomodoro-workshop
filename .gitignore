@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.pomodoro
+.pomodoro-log
+.DS_Store
+.claude/
